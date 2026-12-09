@@ -1,0 +1,58 @@
+1.
+    1. Start 
+    2. set max_number = 0
+    3. start loop
+    4. ask user to input "enter positive numeber or (0 to quit): ", set input request equal to current_number 
+    4.If current_number is equal to 0, end loop
+    5.If current_number is greater than or equal to max_number
+         set max_number equal to current_number
+    6. End loop
+    7. print " The largest number is" + max_number
+    8. End
+     
+
+    
+
+
+2.
+
+    1.Request user to input "name"
+        store "name" as the variable first_name 
+    2. print first_name + " ,Hello,world."
+
+3.
+    1. Set count equal to zero
+    2. set total equal to zero
+    3. loop
+        set variable current_number equal to integer input requested to user saying "enter number or type 0 to quit"
+         If 0 
+             exit loop
+
+        total = total + current_number
+        count = count + 1
+    4. stop loop
+    5. Average = total / count
+    6.return average
+    7.end 
+
+4. 
+    1. Define main list of groceries
+    2. Compare bought items to unbought items  
+        - subtract bought items from list
+        - reorganize new list in alhabetical order
+    3. set new list equal to unbought_items
+    4. print(unbought_items)
+    5. end
+
+5. 
+    1. set variables X and Y to needed given values
+    2. define S = X + Y
+    3. define A = (S/2)
+    4. define P = (X * Y)
+    5. print values ( S, A ,P)
+        sum of S
+        average of A
+        prodcut P
+
+
+

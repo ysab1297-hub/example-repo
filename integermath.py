@@ -1,0 +1,7 @@
+x = int(input(" Please enter a number: "))
+y = int(input(" Please enter another number: "))
+z = int(input( " Please enter another number: "))
+print(x+y+z)
+print(x-y)
+print(z*x)
+print((x+y+z)/z)
