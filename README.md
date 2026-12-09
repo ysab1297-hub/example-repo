@@ -1,3 +1,3 @@
 # Cafe (`cafe.py`)
 
-A Python script (`cafe.py`) for cafe calculations, menu items, or order handling.
+A Python script (`cafe.py`) for cafe menu, ordering, or calculation logic.
